@@ -1,12 +1,4 @@
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
-  deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
+def starkPrime : Nat := 2 ^ 251 + 17 * 2 ^ 192 + 1
+def felt252Max : Nat := starkPrime - 1
 end LeanVerify
